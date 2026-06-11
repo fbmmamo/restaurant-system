@@ -1,0 +1,162 @@
+.reservations-mgmt-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.reservations-mgmt-header h1 {
+  margin-bottom: 20px;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 8px 16px;
+  border: 2px solid #ddd;
+  background: white;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: 500;
+}
+
+.filter-btn:hover {
+  border-color: #2196f3;
+}
+
+.filter-btn.active {
+  background: #2196f3;
+  color: white;
+  border-color: #2196f3;
+}
+
+.reservations-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.reservation-card {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 20px;
+  transition: box-shadow 0.3s;
+}
+
+.reservation-card:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.res-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.res-header h3 {
+  margin: 0 0 5px 0;
+}
+
+.res-date {
+  color: #999;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.status-select {
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: 2px solid #ddd;
+  cursor: pointer;
+  font-weight: 600;
+  transition: border-color 0.3s;
+}
+
+.status-select:focus {
+  outline: none;
+  border-color: #2196f3;
+}
+
+.status-select.pending {
+  border-color: #ff9800;
+}
+
+.status-select.confirmed {
+  border-color: #4caf50;
+}
+
+.status-select.completed {
+  border-color: #4caf50;
+}
+
+.status-select.cancelled {
+  border-color: #f44336;
+}
+
+.res-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.detail {
+  background: #f9f9f9;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 0.95rem;
+}
+
+.detail strong {
+  color: #333;
+}
+
+.special-requests {
+  background: #e3f2fd;
+  padding: 12px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  color: #1976d2;
+}
+
+.special-requests p {
+  margin: 5px 0 0 0;
+}
+
+.delete-btn {
+  width: 100%;
+  padding: 10px;
+  background: #f44336;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: opacity 0.3s;
+}
+
+.delete-btn:hover {
+  opacity: 0.9;
+}
+
+.no-reservations {
+  text-align: center;
+  padding: 40px;
+  color: #999;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  font-size: 1.2rem;
+  color: #666;
+}
